@@ -1,14 +1,13 @@
 # 👋 Hi, I'm lichten
 
-個人開発で、日々の生活をちょっと便利にするツールや、遊び心のあるアプリを作っています。
-思いついたものを気ままに形にするのが好きです。
+Claude Code が何でも作ってくれるので、モバイルアプリとか、ゲームの補助ツールとか、今までは作業時間が長くて手をつけられなかった分野のソフトウェアを作っています。
 
 ## 🛠 主なプロジェクト
 
+- **[SpireScope](https://github.com/lichten/SpireScope)** — Slay the Spire 2 のセーブデータを読み込んでデッキ状態などを表示するツール (C#)
 - **[HabitBoard](https://github.com/lichten/HabitBoard)** — チェックボード（お仕度ボード）をAndroidで再現したアプリ (Kotlin)
 - **[NyanTaskNotes](https://github.com/lichten/NyanTaskNotes)** — Electron + SQLite でローカル環境で動作するタスク管理アプリ (TypeScript)
 - **[sudoku](https://github.com/lichten/sudoku)** — シンプルな数独アプリ。Web / Android / iOS 対応 (TypeScript)
-- **[SpireScope](https://github.com/lichten/SpireScope)** — Slay the Spire 2 のセーブデータを読み込んでデッキ状態などを表示するツール (C#)
 
 ## 💻 使用技術
 
